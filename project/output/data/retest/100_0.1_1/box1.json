@@ -1,0 +1,52 @@
+{
+  "case": "box1",
+  "seed": 100,
+  "accepted": false,
+  "actions": [
+    "quadrature",
+    "quadrature"
+  ],
+  "flags": [
+    "trial_metric",
+    "quadrature"
+  ],
+  "beta": 7.264476524450126e-05,
+  "residual": 0.0022845125436848513,
+  "violations": {
+    "tv": 0.032821331968844625,
+    "bounds": 0.006749467106777041
+  },
+  "L1": [
+    0.017168993429323865
+  ],
+  "L2": [
+    0.06821331951482594
+  ],
+  "Linf": [
+    0.5558169040765513
+  ],
+  "initial_L1": [
+    0.0
+  ],
+  "balance": [
+    0.00011868790800076759
+  ],
+  "n": 256,
+  "ridge": 0.1,
+  "refined": false,
+  "steps": 65,
+  "metric_change": 0.09304652411351569,
+  "coupling_change": 4.6335142244006005e-05,
+  "predictor_L1": [
+    0.01582687947581656
+  ],
+  "correction_L1": [
+    0.0016411300499390182
+  ],
+  "predictor_balance": [
+    6.938893903907228e-18
+  ],
+  "quadrature_change": 0.0034151880014164963,
+  "predictor_residual": 0.0020309935679637117,
+  "corrected_residual": 0.0018114461772094537
+}

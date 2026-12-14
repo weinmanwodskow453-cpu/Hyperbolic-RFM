@@ -1,0 +1,37 @@
+{
+  "case": "box2",
+  "seed": 100,
+  "accepted": false,
+  "actions": [
+    "quadrature",
+    "quadrature"
+  ],
+  "flags": [
+    "quadrature",
+    "fit",
+    "pool",
+    "training",
+    "bounds"
+  ],
+  "beta": 0.031197547480376484,
+  "residual": 0.04342233666141064,
+  "violations": {
+    "bounds": 0.3392705334415611
+  },
+  "L1": [
+    0.17045337706823538
+  ],
+  "L2": [
+    0.24647936885211516
+  ],
+  "Linf": [
+    0.9156325519508577
+  ],
+  "initial_L1": [
+    0.15240105620324013
+  ],
+  "balance": [
+    0.0029229728648551877
+  ],
+  "hybrid": true
+}

@@ -1,0 +1,48 @@
+{
+  "case": "box2",
+  "seed": 100,
+  "accepted": true,
+  "actions": [
+    "quadrature",
+    "accepted"
+  ],
+  "flags": [],
+  "beta": 0.018757154561132926,
+  "residual": 0.004263076314184948,
+  "violations": {
+    "bounds": 0.03441599794074251
+  },
+  "L1": [
+    0.03433893878334653
+  ],
+  "L2": [
+    0.08456130436317374
+  ],
+  "Linf": [
+    0.6856819178776932
+  ],
+  "initial_L1": [
+    0.0
+  ],
+  "balance": [
+    -0.0018236291517348445
+  ],
+  "n": 96,
+  "ridge": 0.1,
+  "refined": true,
+  "steps": 36,
+  "metric_change": 2.6490188835450273e-05,
+  "coupling_change": 6.763970097113026e-08,
+  "predictor_L1": [
+    0.025217479064731332
+  ],
+  "correction_L1": [
+    0.011285063135281251
+  ],
+  "predictor_balance": [
+    6.7890631870151345e-18
+  ],
+  "quadrature_change": 0.004983464983360561,
+  "predictor_residual": 0.004057096713744023,
+  "corrected_residual": 0.002331135297015316
+}

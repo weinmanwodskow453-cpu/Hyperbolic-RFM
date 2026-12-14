@@ -1,0 +1,26 @@
+{
+  "counts": {
+    "weak": 21,
+    "lift": 18,
+    "dg": 159,
+    "modes": 415
+  },
+  "records": 613,
+  "fields_checked": 164,
+  "hashes_checked": 408,
+  "completed": "2026-12-14T07:38:44.113267+00:00",
+  "history_L1_matches": 613,
+  "tests_passed": 53,
+  "report_files": {
+    "理论篇.pdf": {
+      "pages": 37,
+      "sha256": "4afb2961706891c69b4bf55475c5241aa8c2c0b448128a21882dfb12e45309fa"
+    },
+    "数值验证篇.pdf": {
+      "pages": 14,
+      "sha256": "ab9a821ab80ece062b07fb886a0f9edca8fa4ec62e3bd495282ccc707092cbfa"
+    }
+  },
+  "report_table_rows_checked": 42,
+  "spot_checks": "paper_spotchecks.json"
+}

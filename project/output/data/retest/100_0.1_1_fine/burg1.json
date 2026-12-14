@@ -1,0 +1,49 @@
+{
+  "case": "burg1",
+  "seed": 100,
+  "accepted": true,
+  "actions": [
+    "accepted"
+  ],
+  "flags": [],
+  "beta": 0.00081193238021987,
+  "residual": 0.0022883700477566724,
+  "violations": {
+    "tv": 0.0,
+    "bounds": 0.0,
+    "entropy": 0.09651111219155831
+  },
+  "L1": [
+    0.006432556478026364
+  ],
+  "L2": [
+    0.023807688132683538
+  ],
+  "Linf": [
+    0.5928603122693615
+  ],
+  "initial_L1": [
+    0.0009765625
+  ],
+  "balance": [
+    -0.001525674293618733
+  ],
+  "n": 256,
+  "ridge": 0.1,
+  "refined": true,
+  "steps": 90,
+  "metric_change": 2.6470743720208633e-05,
+  "coupling_change": 0.031209781255658375,
+  "predictor_L1": [
+    0.0024075608014391273
+  ],
+  "correction_L1": [
+    0.004946374334325756
+  ],
+  "predictor_balance": [
+    8.673617379884035e-19
+  ],
+  "quadrature_change": 0.00250648880721793,
+  "predictor_residual": 0.0014445507627154216,
+  "corrected_residual": 0.0006900766753385262
+}

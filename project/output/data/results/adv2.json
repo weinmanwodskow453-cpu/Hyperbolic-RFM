@@ -1,0 +1,36 @@
+{
+  "case": "adv2",
+  "seed": 100,
+  "accepted": false,
+  "actions": [
+    "quadrature",
+    "penalty"
+  ],
+  "flags": [
+    "fit",
+    "pool",
+    "training",
+    "bounds"
+  ],
+  "beta": 0.020625496078608727,
+  "residual": 0.0693828526809104,
+  "violations": {
+    "bounds": 2.183749924825483
+  },
+  "L1": [
+    0.5999175229096422
+  ],
+  "L2": [
+    0.77836698114964
+  ],
+  "Linf": [
+    2.737344980195192
+  ],
+  "initial_L1": [
+    0.4849362419246972
+  ],
+  "balance": [
+    -0.46649211424439485
+  ],
+  "hybrid": false
+}

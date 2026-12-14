@@ -1,0 +1,39 @@
+{
+  "case": "burg2",
+  "seed": 100,
+  "accepted": false,
+  "actions": [
+    "quadrature",
+    "quadrature"
+  ],
+  "flags": [
+    "quadrature",
+    "fit",
+    "pool",
+    "training",
+    "bounds",
+    "entropy"
+  ],
+  "beta": 0.02073584700716886,
+  "residual": 0.032268582754677526,
+  "violations": {
+    "bounds": 0.3420433556548772,
+    "entropy": 3.9875210291169054
+  },
+  "L1": [
+    0.3065421529522137
+  ],
+  "L2": [
+    0.3661084321992108
+  ],
+  "Linf": [
+    0.7424402521935896
+  ],
+  "initial_L1": [
+    0.18559277776231195
+  ],
+  "balance": [
+    0.2358769972239917
+  ],
+  "hybrid": false
+}

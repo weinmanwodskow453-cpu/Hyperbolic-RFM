@@ -1,0 +1,12 @@
+{
+  "counts": {
+    "weak": 21,
+    "lift": 18,
+    "dg": 159,
+    "modes": 415
+  },
+  "records": 613,
+  "fields_checked": 164,
+  "hashes_checked": 408,
+  "completed": "2026-12-14T07:38:44.113267+00:00"
+}
